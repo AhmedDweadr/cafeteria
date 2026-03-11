@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "942464497869",
+    "project_id": "fir-7934d",
+    "storage_bucket": "fir-7934d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:942464497869:android:ea516d5c62789c30ad5184",
+        "android_client_info": {
+          "package_name": "com.example.cafe99"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD14aCwG5-F8HrhMPbTLN5Tj5knp4_nr1M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
